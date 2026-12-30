@@ -1,4 +1,4 @@
 # best-repo-ever
 
-I am learning Git.
+Making my 1st change in a conflict.
 
